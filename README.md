@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sree Ram R — The Developer Files" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cinematic-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cinematic-light.svg" />
+    <img src="assets/cinematic-dark.svg" width="100%" alt="Sree Ram R — Animated Cinematic MERN Stack Developer Profile" />
+  </picture>
 </div>
 
 <img src="assets/about.svg" width="100%" alt="Who Am I" />
