@@ -1,15 +1,16 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cinematic-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/cinematic-light.svg" />
-    <img src="assets/cinematic-dark.svg" width="100%" alt="Sree Ram R — Animated Cinematic MERN Stack Developer Profile" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cinematic-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cinematic-light.svg?v=2" />
+    <img src="assets/cinematic-dark.svg?v=2" width="100%" alt="Sree Ram R — Animated Cinematic MERN Stack Developer Profile" />
   </picture>
 </div>
 
 <p align="center">
   <a href="https://github.com/Sreeramoff">GitHub</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/sree-ram-r-b298561b9/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="https://sreeram-portfolio-mu.vercel.app/">Portfolio</a>
+  <a href="https://sreeram-portfolio-mu.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="mailto:rsree8773@gmail.com">Email</a>
 </p>
 
 <img src="assets/about.svg" width="100%" alt="Who Am I" />
