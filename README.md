@@ -6,6 +6,12 @@
   </picture>
 </div>
 
+<p align="center">
+  <a href="https://github.com/Sreeramoff">GitHub</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/sree-ram-r-b298561b9/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://sreeram-portfolio-mu.vercel.app/">Portfolio</a>
+</p>
+
 <img src="assets/about.svg" width="100%" alt="Who Am I" />
 
 I'm **Sree Ram R**, a Computer Science Engineering graduate and entry-level Full Stack Developer specializing in the MERN stack.
